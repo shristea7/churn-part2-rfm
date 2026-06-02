@@ -1,6 +1,6 @@
 # Part 2: RFM Segmentation & Retention Strategy
 
-D2C Customer Churn Capstone — 20 Marks
+D2C Customer Churn Capstone
 
 ## Overview
 
